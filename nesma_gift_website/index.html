@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="هدية صغيرة من زياد إلى نسمة — لأن بعض الأشخاص يستحقون سماء كاملة.">
+  <title>إلى نسمتي ♡ | من زياد</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  
+<button class="sound" id="soundBtn" type="button">
+  ♫ <span>تشغيل الموسيقى</span>
+</button>
+
+<audio id="music" loop preload="auto">
+    <source src="music.mp3.m4a" type="audio/mp4">
+</audio>
+
+
+  <main>
+    <section class="screen active" id="gate">
+      <div class="gate-card glass">
+        <div class="orbit"><span>✦</span><i></i></div>
+        <p class="eyebrow">رسالة وصلت من مجرة بعيدة</p>
+        <h1 class="hero-title">إلى <em>نسمتي</em></h1>
+        <p class="sub">هناك أشياء لا تُفتح بالمفاتيح… بل بكلمة لا يعرفها إلا صاحب الحكاية.</p>
+        <label class="sr-only" for="password">كلمة السر</label>
+        <div class="password-wrap"><input id="password" type="password" inputmode="numeric" placeholder="اكتبي كلمة السر…" autocomplete="off"><button id="unlock" class="gold-btn">افتحي عالمكِ ✧</button></div>
+        <p id="passError" class="error" role="alert"></p>
+        <div class="tiny-stars">✧　⋆　✦　⋆　✧</div>
+        <p class="from">هدية من زياد، بكل الحب</p>
+      </div>
+      <div class="scroll-hint">رحلتك تبدأ هنا <b>↓</b></div>
+    </section>
+
+    <section class="screen" id="welcome">
+      <div class="content center">
+        <p class="eyebrow reveal">31 ديسمبر 2026 · ليلة مختلفة</p>
+        <div class="moon-wrap reveal"><div class="moon"></div><span class="moon-star">✦</span></div>
+        <h2 class="section-title reveal">مش أول سنة لينا…<br><em>بس أتمنى تكون من أجملهم.</em></h2>
+        <p class="lead reveal">يا نسمة، قبل ما السنة تتغير، حبيت أعملك مكان صغير… كل تفصيلة فيه بتقول إنك غالية.</p>
+        <button class="text-btn next" data-go="letter">كمّلي الحكاية <span>←</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="letter">
+      <div class="content letter-layout">
+        <div class="letter-mark reveal">♡</div>
+        <p class="eyebrow reveal">من قلب زياد إلى قلب نسمة</p>
+        <h2 class="section-title reveal">كلام يمكن ما بيتقالش كل يوم</h2>
+        <article class="letter glass reveal">
+          <p>إلى نسمتي، نسمة قلبي ❤️</p>
+          <p>أنا مش عامل الموقع ده عشان أقولك كل سنة وإنتِ طيبة وبس، ولا عشان أحتفل ببداية حكايتنا؛ لأن حكايتنا مش محتاجة مناسبة عشان أحتفل بيها.</p>
+          <p>أنا عامل كل ده عشان أقولك إن وجودك في حياتي من الحاجات اللي نفسي أحافظ عليها مهما عدّت الأيام واتغيرت السنين.</p>
+          <p>يمكن مش بعرف كل مرة أوصفلك إنتِ غالية عندي قد إيه، ويمكن ساعات الكلام ميقدرش يوصل اللي جوايا، بس أتمنى وإنتِ بتتصفحي الموقع ده تحسي إن كل نجمة فيه وراها إحساس، وكل كلمة فيه وراها قلب بيحبك.</p>
+          <p>يا نسمة، أتمنى السنة الجديدة تجيبلك فرحة على قد قلبك، وراحة على قد تعبك، وأحلام تتحقق واحدة واحدة.</p>
+          <p>ونفسي أفضل الشخص اللي تحكيله تفاصيل يومك، وتضحكي معاه من قلبك، وتلاقيه جنبك في الأيام الحلوة والصعبة.</p>
+          <p>مش بوعدك إن كل الأيام هتكون مثالية، لكن بوعدك إني أفضل أحاول أخلي وجودي في حياتك حاجة حلوة.</p>
+          <p>كل سنة وإنتِ نسمتي، وكل سنة وإنتِ حتة جميلة من دنيتي.</p>
+          <p class="signature">بحبك يا نسمة ❤️<br><b>زياد</b></p>
+        </article>
+        <button class="text-btn next" data-go="universe">فيه مفاجأة لسه… <span>←</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="universe">
+      <div class="content center">
+        <p class="eyebrow reveal">حاجة صغيرة من السما</p>
+        <h2 class="section-title reveal">لو كل نجمة أمنية…<br><em>كنت هتمنالك السما كلها.</em></h2>
+        <p class="lead reveal">اضغطي على النجوم واجمعي أمنياتكِ ✨</p>
+        <div class="wish-sky reveal" id="wishSky" aria-label="نجوم تفاعلية">
+          <button class="wish-star s1" data-wish="أتمنى قلبك يفضل مطمّن ومبسوط.">✦</button>
+          <button class="wish-star s2" data-wish="أتمنى كل حلم بعيد يقرب منكِ.">✧</button>
+          <button class="wish-star s3" data-wish="أتمنى تلاقي في كل يوم سبب جديد للضحكة.">✦</button>
+          <button class="wish-star s4" data-wish="وأتمنى أفضل أشاركك لحظات حلوة كتير.">✧</button>
+          <button class="wish-star s5" data-wish="أتمنى السنة دي تكون حنينة على قلبك.">✦</button>
+          <div class="wish-heart">♡</div>
+        </div>
+        <p id="wishText" class="wish-text" aria-live="polite">اختاري نجمة…</p>
+        <button class="text-btn next" data-go="countdown">نشوف السنة الجديدة <span>←</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="countdown">
+      <div class="content center">
+        <p class="eyebrow reveal">صفحة جديدة… وإحساس مستمر</p>
+        <h2 class="section-title reveal">أهلًا <em>2027</em></h2>
+        <p class="lead reveal" id="countMessage">كل سنة وإنتِ بخير يا نسمتي.</p>
+        <div class="count-grid reveal">
+          <div><strong id="days">00</strong><span>يوم</span></div>
+          <div><strong id="hours">00</strong><span>ساعة</span></div>
+          <div><strong id="minutes">00</strong><span>دقيقة</span></div>
+          <div><strong id="seconds">00</strong><span>ثانية</span></div>
+        </div>
+        <p class="count-note">الوقت المتبقي لأول لحظة في 2027</p>
+        <div class="final-heart">♡</div>
+        <h3 class="final-line">وجودك هو الهدية الحلوة في كل سنة.</h3>
+        <p class="from">من زياد… لنسمته المفضلة</p>
+        <button class="gold-btn" id="fireBtn">اضغطي هنا يا نسمتي ✨</button>
+        <button class="text-btn" id="restart">ارجعي لأول الصفحة ↑</button>
+      </div>
+    </section>
+  </main>
+  <div id="fireworks" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body></html>
